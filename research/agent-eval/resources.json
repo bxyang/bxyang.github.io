@@ -1,7 +1,60 @@
 {
-  "updated": "2026-10-05",
+  "updated": "2026-10-12",
   "since": "2026-01-01",
   "resources": [
+    {
+      "date": "2026-10-09",
+      "organization": "Arize AI",
+      "kind": "工程方案",
+      "title": "用会话审阅界面校准 Agent 自动评分",
+      "url": "https://arize.com/blog/alignment-is-a-human-ai-workflow-custom-views/",
+      "summary": "从 Alyx 生产会话中抽取成功、失败与模糊案例，将对话、工具序列、产物和 rubric 放在同一审阅界面。通过人工标签与自动评分的分歧修改裁判或标准，再在会话级仪表盘持续检查；强调保留原始证据，避免摘要遗漏影响判断。",
+      "date_evidence": "署名 Dheeraj Bandaru；官方 WordPress API date=2026-10-09T11:25:34。",
+      "verified_on": "2026-10-12",
+      "note": "正文只显示月份，按官方文章 API 的原始发布日期归档。"
+    },
+    {
+      "date": "2026-10-08",
+      "organization": "LangChain / Snyk",
+      "kind": "实践博客",
+      "title": "Snyk 支持 Agent 的离线回归与线上评价",
+      "url": "https://www.langchain.com/blog/how-snyk-turned-an-internal-support-agent-into-a-customer-feature",
+      "summary": "介绍 Snyk Assist 如何把真实问题与参考答案、红队测试纳入离线评测，并在每次 PR 上运行真实 Agent，以仓库中约定的阈值控制发布。生产运行通过定时任务评价问题相关性与回答效果，失败轨迹再转入测试集；文中业务成效为团队报告，未作为独立验证结果。",
+      "date_evidence": "正文 October 8, 2026；署名 Oliver Armstrong，LangChain 官方客户实践，引用 Snyk 工程团队。",
+      "verified_on": "2026-10-12"
+    },
+    {
+      "date": "2026-10-06",
+      "organization": "OpenAI / Ironclad",
+      "kind": "研究博客",
+      "title": "在合同软件中评估复杂业务流程的执行",
+      "url": "https://openai.com/index/advancing-computer-use-with-ironclad/",
+      "summary": "与 Ironclad 从法律、商务和采购工作中选取 11 项研究任务，每项按 8—50 条标准检查配置成果，涵盖审批规则及不同条件下的流程行为。模型在产品环境中执行任务；比较采用不同推理档位，耗时为模拟估计，结果范围限于这组研究任务。",
+      "date_evidence": "正文 October 6, 2026；OpenAI 署名，正文说明与 Ironclad 的研究合作。",
+      "verified_on": "2026-10-12"
+    },
+    {
+      "date": "2026-10-06",
+      "organization": "Arize Phoenix 社区贡献者",
+      "kind": "工程方案",
+      "title": "用确定性轨迹检查发现工具调用缺陷",
+      "url": "https://arize.com/blog/agent-traces-without-llm-judge/",
+      "summary": "介绍 tracelint 如何结合 OpenInference 轨迹、工具 schema 与显式失败规则，检测无效参数和将失败结果用于有副作用操作等问题，并接入 CI。区分可证实缺陷、待人工复查的疑点和证据不足未检查；这些规则不代替任务语义正确性评价。",
+      "date_evidence": "Arize 官方博客注明客座作者 Ashwin Govind Ugale 为 Phoenix 开源贡献者；官方 WordPress API date=2026-10-06T07:00:07。",
+      "verified_on": "2026-10-12",
+      "note": "正文只显示月份，按官方文章 API 的原始发布日期归档。"
+    },
+    {
+      "date": "2026-10-05",
+      "organization": "Arize AI",
+      "kind": "工程方案",
+      "title": "用 Harbor 与 Phoenix 复现 Agent 及工具评测",
+      "url": "https://arize.com/blog/ai-agent-benchmarking-harbor-arize-phoenix/",
+      "summary": "为每次试验建立独立沙箱，在预置数据的真实 Phoenix 服务上运行 PXI、Claude Code 或 Codex，通过验证器检查数据库状态与任务结果。把任务版本、奖励、执行错误和轨迹关联到实验，并检查即使答对仍可能出现的多余轮次和工具调用。",
+      "date_evidence": "署名 Elizabeth Hutton；官方 WordPress API date=2026-10-05T07:19:10。",
+      "verified_on": "2026-10-12",
+      "note": "正文只显示月份，按官方文章 API 的原始发布日期归档。 收录技术正文，未观看文中提及的 10 月 8 日活动。"
+    },
     {
       "date": "2026-10-02",
       "organization": "Arize AI",
@@ -35,14 +88,15 @@
       "verified_on": "2026-10-05"
     },
     {
-      "date": "2026-09-29",
-      "organization": "Google Cloud",
-      "kind": "工程方案",
-      "title": "为大规模 Agent 评测加速沙箱启动",
-      "url": "https://cloud.google.com/blog/products/containers-kubernetes/accelerate-agentic-rl-with-gke-agent-sandbox",
-      "summary": "介绍 GKE Agent Sandbox 如何缓解并行 Agent 训练和评测中的环境启动瓶颈，并衔接编排 SDK 与任务运行框架。以软件工程任务环境测试启动延迟和资源开销；加速结果衡量的是评测基础设施，不代表 Agent 任务成功率提高。",
-      "date_evidence": "正文 September 29, 2026；署名 Tinsley Shi、Tomer Glottmann。",
-      "verified_on": "2026-10-05"
+      "date": "2026-09-30",
+      "organization": "Hamel Husain",
+      "kind": "实践博客",
+      "title": "试用 Claude 自动评测工具后的流程反馈",
+      "url": "https://hamel.dev/blog/posts/claude-auto-evals/index.html",
+      "summary": "基于租赁助手对话试用自动构建评测与逐轮优化工具，讨论过早选定失败类型、缺乏上下文的标签复核，以及把多类错误合成一个评估器的问题。也记录工具发现转接和格式问题的能力；建议先查看数据、提供就地标注界面，并检查裁判提示或代码。",
+      "date_evidence": "正文 Published September 30, 2026；署名 Hamel Husain。",
+      "verified_on": "2026-10-12",
+      "note": "依据作者发布的试用文字整理，未观看关联直播；反馈针对当时版本。"
     },
     {
       "date": "2026-09-29",
@@ -55,13 +109,13 @@
       "verified_on": "2026-10-05"
     },
     {
-      "date": "2026-09-28",
-      "organization": "Anthropic",
+      "date": "2026-09-29",
+      "organization": "Google Cloud",
       "kind": "工程方案",
-      "title": "用 Claude 自动构建评测并逐轮优化 Agent",
-      "url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/",
-      "summary": "介绍 build-eval 与 hillclimb：先由人确认样例和评分方式，测量运行噪声，再每轮只改一处提示词、技能或运行配置，比较训练与保留集结果并回退退化。讨论样例代表性、答案泄漏和过拟合，提供客服任务与 API skill 的实践示例。",
-      "date_evidence": "正文 Published Sep 28, 2026；署名 Lance Martin；链接至 anthropics/skills 的 claude-api。",
+      "title": "为大规模 Agent 评测加速沙箱启动",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/accelerate-agentic-rl-with-gke-agent-sandbox",
+      "summary": "介绍 GKE Agent Sandbox 如何缓解并行 Agent 训练和评测中的环境启动瓶颈，并衔接编排 SDK 与任务运行框架。以软件工程任务环境测试启动延迟和资源开销；加速结果衡量的是评测基础设施，不代表 Agent 任务成功率提高。",
+      "date_evidence": "正文 September 29, 2026；署名 Tinsley Shi、Tomer Glottmann。",
       "verified_on": "2026-10-05"
     },
     {
@@ -76,6 +130,26 @@
       "note": "正文只显示月份，按官方文章 API 的原始发布日期归档。"
     },
     {
+      "date": "2026-09-28",
+      "organization": "Anthropic",
+      "kind": "工程方案",
+      "title": "用 Claude 自动构建评测并逐轮优化 Agent",
+      "url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/",
+      "summary": "介绍 build-eval 与 hillclimb：先由人确认样例和评分方式，测量运行噪声，再每轮只改一处提示词、技能或运行配置，比较训练与保留集结果并回退退化。讨论样例代表性、答案泄漏和过拟合，提供客服任务与 API skill 的实践示例。",
+      "date_evidence": "正文 Published Sep 28, 2026；署名 Lance Martin；链接至 anthropics/skills 的 claude-api。",
+      "verified_on": "2026-10-05"
+    },
+    {
+      "date": "2026-09-24",
+      "organization": "LangChain",
+      "kind": "产品方案",
+      "title": "LangSmith Engine 的红队测试与修复验证",
+      "url": "https://www.langchain.com/blog/langsmith-engine-v2-redteam",
+      "summary": "介绍根据生产轨迹和仓库构造主动测试、发现低效路径，并在提出修复后复现失败、运行同一批输入和检查结果的流程。验证后的修改再交给用户审阅；文章发布时，主动红队和自动修复验证面向 LangSmith Deployment 用户以私测形式提供。",
+      "date_evidence": "正文 September 24, 2026；署名 Ben Tannyhill、Trammell Saltzgaber。",
+      "verified_on": "2026-10-12"
+    },
+    {
       "date": "2026-09-24",
       "organization": "Arize AI / TypeSafe AI",
       "kind": "工程方案",
@@ -85,6 +159,16 @@
       "date_evidence": "正文署名 Sally-Ann DeLucia、Jim Bennett；官方 WordPress API date=2026-09-24T11:38:36。",
       "verified_on": "2026-09-30",
       "note": "正文只显示月份，按官方文章 API 的原始发布日期归档，不采用搜索结果的相对日期。"
+    },
+    {
+      "date": "2026-09-23",
+      "organization": "Langfuse",
+      "kind": "工程方案",
+      "title": "用 Jev 同时识别对话中的纠正、追问与解决信号",
+      "url": "https://langfuse.com/blog/2026-09-23-catching-conversation-signals-in-langfuse",
+      "summary": "将用户纠正、追问、情绪与结果确认分别建成判断问题，在同一段会话上并行评分，并把结果写回生产或历史轨迹。以改签对话说明最终解决问题与过程中出现错误可以同时成立，便于定位需要人工查看的会话。",
+      "date_evidence": "正文 September 23, 2026；署名 Annabell Schäfer，Langfuse 官方博客。",
+      "verified_on": "2026-10-12"
     },
     {
       "date": "2026-09-23",
@@ -108,16 +192,6 @@
     },
     {
       "date": "2026-09-21",
-      "organization": "LangChain / TypeSafe AI",
-      "kind": "产品方案",
-      "title": "在 LangSmith 中配置 Jev 在线评测",
-      "url": "https://www.langchain.com/blog/jev-is-now-available-in-langsmith-evals",
-      "summary": "将运行记录或对话映射为待评估状态，再用是非、分类或等级问题返回结构化反馈，接入筛选、告警与工作流。说明有类型的窄判断与需要书面理由的开放判断的适用差异；引用的是此前单个天气 Agent 的小规模实验，并非新的普遍准确率证明。",
-      "date_evidence": "正文及官方目录日期 September 21, 2026；署名 Winston Huynh。",
-      "verified_on": "2026-09-30"
-    },
-    {
-      "date": "2026-09-21",
       "organization": "NVIDIA",
       "kind": "方法博客",
       "title": "从工具调用到任务完成分层评估 Agent",
@@ -125,6 +199,16 @@
       "summary": "区分单步工具调用与端到端任务结果，说明任务、重复试验、交互轮次和执行步骤的关系。建议同时记录成功率、重复运行波动、工具与参数准确性，以及每次成功的成本；能检查最终环境状态时采用可执行验证，语义评分则需要人工校准。",
       "date_evidence": "正文 Sep 21, 2026；署名 Sophia Abbassi、Chris Alexiuk、Davide Onofrio、Gomathy Venkata Krishnan。",
       "verified_on": "2026-10-05"
+    },
+    {
+      "date": "2026-09-21",
+      "organization": "LangChain / TypeSafe AI",
+      "kind": "产品方案",
+      "title": "在 LangSmith 中配置 Jev 在线评测",
+      "url": "https://www.langchain.com/blog/jev-is-now-available-in-langsmith-evals",
+      "summary": "将运行记录或对话映射为待评估状态，再用是非、分类或等级问题返回结构化反馈，接入筛选、告警与工作流。说明有类型的窄判断与需要书面理由的开放判断的适用差异；引用的是此前单个天气 Agent 的小规模实验，并非新的普遍准确率证明。",
+      "date_evidence": "正文及官方目录日期 September 21, 2026；署名 Winston Huynh。",
+      "verified_on": "2026-09-30"
     },
     {
       "date": "2026-09-20",
@@ -145,6 +229,16 @@
       "summary": "区分通用编程能力基准与特定工作流评测，建议从用户任务和重复失败中构建私有样例，配置可运行环境与代码测试，再补充代码质量、交互行为和线上产品指标。提要依据作者问答正文，未观看文中链接的 Copilot 演讲。",
       "date_evidence": "正文 Published September 19, 2026；Modified September 21, 2026；按首发归档。",
       "verified_on": "2026-10-05"
+    },
+    {
+      "date": "2026-09-18",
+      "organization": "Langfuse",
+      "kind": "产品方案",
+      "title": "在 Langfuse 中用 Jev 评价 Agent 运行",
+      "url": "https://langfuse.com/blog/2026-09-18-using-typesafes-jev-for-evals",
+      "summary": "说明如何以任务、工具调用与最终输出组成裁判输入，用分类、等级与二元问题分别评价失败模式、严重程度和人工复查需求。介绍返回概率的使用方式，也指出缺少解释、长上下文退化和需要设计不确定情况处理路径等限制。",
+      "date_evidence": "正文 September 18, 2026；署名 Annabell Schäfer、Hassieb Pakzad，Langfuse 官方博客。",
+      "verified_on": "2026-10-12"
     },
     {
       "date": "2026-09-18",

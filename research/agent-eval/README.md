@@ -47,3 +47,14 @@
 - Google Cloud 数据衡量沙箱启动效率；LangChain 是线上 A/B 实验；Arize 缓存比较同时改变模型与服务商，费用为估算。提要保留测量范围。
 - Anthropic 原始方法与 Arize 工程接入分别收录；Multiverse Computing 已核实组织署名，收录博客而非单独增加论文。
 - 持续更新的 Arize Agent Evaluation 指南、旧 AWS Agent EvalKit 文章和泛可观测性更新未作为当周新资料。未核实到足够明确的新增中文公司文章，未用社区转载替代。
+
+## 每周检索：2026-10-12
+
+覆盖上一完整周 2026-10-05—10-11（W41），回查 09-12—10-11。新增 9 条：W41 五条，补漏 W40 一条、W39 两条、W38 一条，累计 124 条。不宣称全网穷尽。
+
+- 核对 OpenAI / Ironclad、Arize、LangChain / Snyk、Langfuse 与 Hamel Husain 原文；定向检索主要模型公司、云厂商、评测工具、研究者及中文公司技术来源。
+- Arize 三篇正文仅显示月份，以官方 WordPress REST API 的 date 确认首发日。tracelint 是 Phoenix 社区贡献者客座文章，未写成 Arize 员工项目。
+- Ironclad 比较限于 11 项研究任务，两个模型使用不同推理档位，耗时是模拟估计；没有将其写成实际客户节时。Snyk 的业务成效保留团队报告属性。
+- Hamel 试用反馈按 09-30 原文归档，不冒充直播观看笔记；Harbor 工程文章按 10-05 归档，不按其预告的 10-08 活动日期归档。未观看关联视频。
+- LangSmith Engine 与 Langfuse 两篇补回原始发布周；产品方案不作为独立效果验证。已有路由实验与 Jev 接入资料按 URL 去重。
+- Arize 长期记忆文章尚未取得可确认的日级首发证据，暂不归周。Braintrust 日志与成本更新、Arize Cost Agent 等偏可观测性或成本管理内容未单列；旧文、单轮裁判排行榜、无明确机构关系的社区转载未纳入。中文检索未核实到符合范围的新一手技术资料。
