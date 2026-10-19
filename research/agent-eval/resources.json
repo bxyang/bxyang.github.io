@@ -1,7 +1,48 @@
 {
-  "updated": "2026-10-12",
+  "updated": "2026-10-19",
   "since": "2026-01-01",
   "resources": [
+    {
+      "date": "2026-10-16",
+      "organization": "Google Cloud",
+      "kind": "实践博客",
+      "title": "从 Agent 插件测试中总结四项评测工程经验",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/four-eval-engineering-lessons/",
+      "summary": "以 Google Cloud Developer 插件为例，讨论只评最终回复导致误判、扁平日志掩盖并行调用顺序，以及权限错误遮蔽后续行为的问题。建议保留执行轨迹与轮次结构，配合真实沙箱和仅规划两种测试，并用专家维护的基准集持续回归。",
+      "date_evidence": "正文 October 16, 2026；署名 Casey West，Google Cloud AI 基础设施与应用工程开发者关系负责人。",
+      "verified_on": "2026-10-19"
+    },
+    {
+      "date": "2026-10-16",
+      "organization": "AWS",
+      "kind": "工程方案",
+      "title": "将多 Agent 质量检查贯穿开发与生产运行",
+      "url": "https://aws.amazon.com/blogs/machine-learning/building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock-agentcore/",
+      "summary": "以 AWS 内部销售多 Agent 系统为例，将工具、子 Agent 和跨 Agent 编排分别纳入评测，围绕数据与数值正确性建立参考集。串联版本实验、CI/CD 门禁、灰度评分、对抗测试、漂移监测与反馈，说明常规延迟和错误率监控为何不能替代质量检查。",
+      "date_evidence": "正文 16 OCT 2026；AWS 官方博客，署名 Rui Li、Alok Singh 等，介绍 AWS SMGS Operations 团队实践。",
+      "verified_on": "2026-10-19"
+    },
+    {
+      "date": "2026-10-15",
+      "organization": "LangChain",
+      "kind": "方法指南",
+      "title": "从真实轨迹开始建立 Agent 评测",
+      "url": "https://www.langchain.com/blog/common-questions-about-agent-evals",
+      "summary": "从少量真实轨迹和明确的目标行为建立基线，再将线上失败补入离线测试集。讨论单个步骤、最终回复、完整会话与环境最终状态的评价范围，以及代码评分、模型裁判和人工审阅的分工；强调用人工标签校准裁判，持续检查发布后的表现。",
+      "date_evidence": "正文 October 15, 2026；署名 Divya Santhanam，LangChain 官方博客。",
+      "verified_on": "2026-10-19"
+    },
+    {
+      "date": "2026-10-12",
+      "organization": "Arize AI",
+      "kind": "实验博客",
+      "title": "固定任务与沙箱，比较工具描述对 Agent 行为的影响",
+      "url": "https://arize.com/blog/how-to-test-agent-tool-descriptions-with-harbor-and-phoenix/",
+      "summary": "在固定的 18 项任务与沙箱数据上，对多种 Agent 配置重复运行，分别记录答案正确性、工具次数和成本。通过轨迹发现多余技能加载，修改工具描述后重跑；强调先校验裁判对等价答案的处理，再比较效率，文中改善仅针对该任务集。",
+      "date_evidence": "Arize 官方博客；官方 WordPress REST API date=2026-10-12T07:30:47。",
+      "verified_on": "2026-10-19",
+      "note": "正文只显示月份，按官方文章 API 的原始发布日期归档。依据技术正文整理，未观看关联研讨会录像。"
+    },
     {
       "date": "2026-10-09",
       "organization": "Arize AI",
@@ -54,6 +95,16 @@
       "date_evidence": "署名 Elizabeth Hutton；官方 WordPress API date=2026-10-05T07:19:10。",
       "verified_on": "2026-10-12",
       "note": "正文只显示月份，按官方文章 API 的原始发布日期归档。 收录技术正文，未观看文中提及的 10 月 8 日活动。"
+    },
+    {
+      "date": "2026-10-03",
+      "organization": "Microsoft / Hugging Face",
+      "kind": "研究博客",
+      "title": "ThinkingBox：用最终业务状态检查 Agent 是否真正完成任务",
+      "url": "https://huggingface.co/blog/microsoft/thinkingbox",
+      "summary": "介绍 ThinkingBox 如何在隔离 MCP 会话中运行 507 项有状态业务任务，直接检查最终数据库记录和副作用，并从相同初始状态重复 20 次。区分单次成功、至少成功一次与实测 20 次全成功，展示有效工具调用和正常结束仍可能留下错误业务状态。",
+      "date_evidence": "正文 Published October 3, 2026；署名 Tuhin Kundu，发布于 Microsoft 组织账号，正文明确为 Microsoft 与 Hugging Face 联合博客。",
+      "verified_on": "2026-10-19"
     },
     {
       "date": "2026-10-02",
