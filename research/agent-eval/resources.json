@@ -1,7 +1,67 @@
 {
-  "updated": "2026-10-19",
+  "updated": "2026-12-16",
   "since": "2026-01-01",
   "resources": [
+    {
+      "date": "2026-12-11",
+      "organization": "Expedia Group / LangChain",
+      "kind": "实践博客",
+      "title": "Expedia 的离线评测、发布门禁与线上监测",
+      "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+      "summary": "Expedia 团队介绍围绕失效模式构建数据集，并在开发、CI 门禁和线上采样中复用评分器。团队用人工标签校准模型裁判，先运行确定性检查，再将确认的线上失败补入开发集。",
+      "date_evidence": "正文 December 11, 2026；LangChain 客户实践文章，由 Expedia 团队署名。",
+      "verified_on": "2026-12-16"
+    },
+    {
+      "date": "2026-12-08",
+      "organization": "LangChain / Cogent Security",
+      "kind": "实践博客",
+      "title": "安全 Agent 的沙箱回归与生产轨迹分析",
+      "url": "https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith",
+      "summary": "Cogent 介绍在本地沙箱多次运行 50—60 条查询，以模型裁判同时检查工具轨迹和最终回答；生产会话另按小时评分，线上失败回流测试集。团队利用 LangSmith Engine 分析轨迹寻找现有评分未覆盖的问题；效果为客户案例报告。",
+      "date_evidence": "正文 December 8, 2026；署名 Sofia Sulikowski，LangChain 客户案例。",
+      "verified_on": "2026-12-16"
+    },
+    {
+      "date": "2026-12-07",
+      "organization": "AWS / NMDP",
+      "kind": "工程方案",
+      "title": "评估文档校验 Agent 的工具使用与结果",
+      "url": "https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/",
+      "summary": "AWS 与 NMDP 介绍两层方案：多 Agent 根据业务规则校验文档提取结果，再用轨迹评分器检查校验 Agent 本身。示例对 10 份模拟 HLA 报告各运行并评分一次；规则检查不等同于临床正确性判断。",
+      "date_evidence": "正文 07 DEC 2026；AWS 作者与 NMDP 的 Giri Reddy 合著。",
+      "verified_on": "2026-12-16"
+    },
+    {
+      "date": "2026-12-04",
+      "organization": "LangChain",
+      "kind": "方法博客",
+      "title": "领域专家如何参与 Agent 评测",
+      "url": "https://www.langchain.com/blog/citizen-evaluator-developer",
+      "summary": "讨论领域专家与工程师如何合作：专家定义期望行为并标注运行样本，工程师据此构建评分器和回归数据。文章以金融助手及内部销售 Agent 为例，介绍人工修改和用户后续交互等反馈信号的使用。",
+      "date_evidence": "正文 December 4, 2026；署名 Joel Johnson，LangChain 官方博客。",
+      "verified_on": "2026-12-16"
+    },
+    {
+      "date": "2026-12-03",
+      "organization": "LangChain",
+      "kind": "产品方案",
+      "title": "围绕业务目标分析 Agent 轨迹并生成回归案例",
+      "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+      "summary": "介绍 LangSmith Engine Goals 如何依据业务目标调查生产轨迹，分析工具调用、用户反馈和执行路径，再建议改进。文章还描述将发现的问题加入回归数据集，并评估修复；这是产品团队介绍的方案。",
+      "date_evidence": "正文 December 3, 2026；署名 Ben Tannyhill，LangChain 官方博客。",
+      "verified_on": "2026-12-16"
+    },
+    {
+      "date": "2026-12-02",
+      "organization": "LangChain Labs",
+      "kind": "实践博客",
+      "title": "从生产轨迹构建文档 Agent 基准与线上评测",
+      "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+      "summary": "团队从文档问答 Agent 的生产轨迹构建任务，保留 128 条问题作为评测集，并用模拟环境减少工具及数据变化带来的影响；每题重复 8 次，结合线上流量评测比较模型。测试集有意增加基础模型较难的问题，结果应按该设置理解。",
+      "date_evidence": "正文 December 2, 2026；LangChain Labs 署名。",
+      "verified_on": "2026-12-16"
+    },
     {
       "date": "2026-10-16",
       "organization": "Google Cloud",
